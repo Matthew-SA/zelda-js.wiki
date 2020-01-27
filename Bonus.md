@@ -1,0 +1,1 @@
+Project is meant to be fairly minimal for demo purposes, but would eventually like to add multiple enemy types and a “dungeon” for the player to explore.
