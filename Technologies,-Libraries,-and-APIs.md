@@ -1,1 +1,1 @@
-	Project will primarily use vanilla JS and canvas.  I’ll also look into PIXI js (if allowed).  Later in development will look to add sound / music through standard JS or library.
+Project will primarily use vanilla JS and canvas.  I’ll also look into PIXI js (if allowed).  Later in development will look to add sound / music through standard JS or library.
